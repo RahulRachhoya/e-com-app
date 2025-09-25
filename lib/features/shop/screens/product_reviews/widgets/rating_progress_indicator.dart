@@ -1,5 +1,4 @@
 import 'package:ecommerce/features/shop/screens/product_reviews/widgets/progress_indicator.dart';
-import 'package:flutter/cupertino.dart';
 import 'package:flutter/material.dart';
 
 class EOverallProductRating extends StatelessWidget {

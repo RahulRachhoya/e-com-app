@@ -6,7 +6,6 @@ import 'package:ecommerce/utils/constants/images_string.dart';
 import 'package:ecommerce/utils/constants/sizes.dart';
 import 'package:ecommerce/utils/helper/helper_functions.dart';
 import 'package:flutter/material.dart';
-import 'package:flutter/widgets.dart';
 
 class ECartItems extends StatelessWidget {
   const ECartItems({super.key});

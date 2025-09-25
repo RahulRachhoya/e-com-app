@@ -6,7 +6,7 @@ import 'package:ecommerce/utils/constants/colors.dart';
 import 'package:ecommerce/utils/helper/helper_functions.dart';
 import 'package:flutter/material.dart';
 import 'package:get/instance_manager.dart';
-import 'package:get/state_manager.dart';
+import 'package:get/state_manager.dart' ;
 import 'package:iconsax/iconsax.dart';
 
 class NavigationMenu extends StatelessWidget {
